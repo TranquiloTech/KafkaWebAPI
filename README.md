@@ -1,2 +1,3 @@
-# KafkaWebAPI
-Projeto Kafka em Java para visualização de POSTs.
+# Projeto Spring Boot com Kafka
+
+Tranquilo!
